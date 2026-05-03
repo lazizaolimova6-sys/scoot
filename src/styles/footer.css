@@ -1,0 +1,64 @@
+.mama{
+    margin-top: 700px;
+}
+.mantlarcha {
+    width: 1000px;
+  height:300px;
+  object-fit: cover;
+  margin-bottom: 102px;
+  
+}
+.matin99 h2{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 50px;
+line-height: 100%;
+letter-spacing: -0.04em;
+color: #fff;
+width: 400px;
+margin-top: 100px;
+margin-left: 106px;
+
+}
+.orap{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+   gap: 10px;
+}
+.imglar{
+    margin-top: 100px;
+   margin-right: 106px;
+}
+.ff{
+    width: 1000px;
+height: 65px;
+background: #333a44;
+margin-top: 40px;
+
+}
+.yoz{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 20px;
+    padding-left: 168px;
+    padding-right: 165px;
+    
+
+}
+.noaz{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+
+}
+.noaz li{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 15px;
+line-height: 167%;
+color: #939caa;
+}

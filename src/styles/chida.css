@@ -1,0 +1,32 @@
+.sora3{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+   
+  
+}
+    
+
+.sora h2{
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 24px;
+line-height: 117%;
+letter-spacing: -0.04em;
+color: #495567;
+margin-top: 40px;
+margin-bottom: 27px;
+}
+.sora p{
+font-family: var(--second-family);
+font-weight: 400;
+font-size: 15px;
+line-height: 167%;
+color: #939caa;
+width: 300px;
+
+}
+.uchoq{
+    position: relative; /* bu kerak */
+  width: 100%;
+  height: 400px;
+}

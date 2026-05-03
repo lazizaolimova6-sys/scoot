@@ -1,0 +1,164 @@
+.ormon img{
+    width: 1000px;
+height: 200px;
+margin-bottom: 60px;
+}
+.qora{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.qora5 h2{
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: -0.04em;
+color: #495567;
+width: 445px;
+}
+.qora5 p{
+font-family: var(--second-family);
+font-weight: 400;
+font-size: 15px;
+line-height: 167%;
+color: #939caa;
+width: 445px;
+margin-top: 24px;
+margin-bottom: 40px;
+}
+.qora5 button{
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 15px;
+line-height: 167%;
+text-align: center;
+color: #fff;
+width: 180px;
+height: 53px;
+background: #fcb72b;
+border-radius: none;
+border: #fff;
+}
+.hepy h2{
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: -0.04em;
+text-align: center;
+color: #495567;
+}
+.charos2 h2{
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 24px;
+line-height: 117%;
+letter-spacing: -0.04em;
+text-align: center;
+color: #495567;
+margin-top: 32px;
+}
+.charos2 p{
+font-family: var(--second-family);
+font-weight: 400;
+font-size: 15px;
+line-height: 167%;
+text-align: center;
+color: #939caa;
+margin-top: 27px;
+width: 350px;
+}
+.uzum2 h2{
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 24px;
+line-height: 117%;
+letter-spacing: -0.04em;
+text-align: center;
+color: #495567;
+margin-top: 32px;
+}
+.uzum2 p{
+font-family: var(--second-family);
+font-weight: 400;
+font-size: 15px;
+line-height: 167%;
+text-align: center;
+color: #939caa;
+margin-top: 27px;
+width: 350px;
+}
+.uzum0 h2{
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 24px;
+line-height: 117%;
+letter-spacing: -0.04em;
+text-align: center;
+color: #495567;
+margin-top: 32px;
+}
+.uzum0 p{
+font-family: var(--second-family);
+font-weight: 400;
+font-size: 15px;
+line-height: 167%;
+text-align: center;
+color: #939caa;
+margin-top: 27px;
+width: 350px;
+}
+.hepy{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    margin-left: 350px;
+    margin-top: 120px;
+    margin-bottom: 48px;
+}
+.polo1{
+    width: 1110px;
+height: 128px;
+background: #f2f5f9;
+display: flex;
+align-items: center;
+gap: 620px;
+margin-top:24px
+}
+.sora55 h1{
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 24px;
+line-height: 117%;
+letter-spacing: -0.04em;
+color: #495567;
+padding-left: 40px;
+}
+.sora55 h2{
+font-family: var(--second-family);
+font-weight: 400;
+font-size: 15px;
+line-height: 167%;
+color: #495567;
+margin-top: 8px;
+padding-left: 40px;
+}
+.buton button{
+    width: 180px;
+height: 53px;
+background: #fcb72b;
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 15px;
+line-height: 167%;
+text-align: center;
+color: #fff;
+border: #f2f5f9;
+
+
+}
+.polo{
+    margin-top: 120px;
+}

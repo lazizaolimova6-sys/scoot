@@ -1,0 +1,38 @@
+.orab_turuvchi ul li {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 167%;
+    color: #939caa;
+}
+
+.orab_turuvchi button {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 167%;
+    text-align: center;
+    color: #fff;
+    background: #fcb72b;
+    width: 150px;
+    height: 40px;
+    border-radius: 0%;
+    border: none;
+
+}
+
+.orab_turuvchi {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 32px;
+    margin-bottom: 34px;
+}
+
+.orab_turuvchi ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+
+}

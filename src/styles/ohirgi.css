@@ -1,0 +1,45 @@
+.divlar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 380px;
+}
+.matin h2{
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: -0.04em;
+color: #495567;
+width: 445px;
+}
+.matin p{
+font-family: var(--second-family);
+font-weight: 400;
+font-size: 15px;
+line-height: 167%;
+color: #939caa;
+width: 415px;
+margin-top: 24px;
+margin-bottom: 40px;
+}
+.matin button{
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 15px;
+line-height: 167%;
+text-align: center;
+color: #fff;
+width: 180px;
+height: 53px;
+background: #fcb72b;
+}
+.oquvchi{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative; /* bu kerak */
+  width: 100%;
+  height: 400px;
+   
+}

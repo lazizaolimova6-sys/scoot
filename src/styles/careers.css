@@ -1,0 +1,42 @@
+.daraxt img{
+    width: 1000px;
+height: 200px;
+}
+.gilos img{
+width: 1000px;
+height: 400px;
+margin-top: 100px;
+}
+.qovun h2{
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: -0.04em;
+color: #495567;
+width: 600px;
+}
+.qovun p{
+font-family: var(--second-family);
+font-weight: 400;
+font-size: 15px;
+line-height: 167%;
+color: #939caa;
+}
+.qovun button{
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 15px;
+line-height: 167%;
+text-align: center;
+color: #fff;
+width: 180px;
+height: 53px;
+background: #fcb72b;
+border: #fff;
+}
+.qovun{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
